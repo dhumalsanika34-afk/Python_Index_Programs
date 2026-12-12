@@ -6,6 +6,6 @@ def factorial(n):
 
 num = int(input("Enter a number: "))
 
-result = factorial(num)
 
-print("Factorial of", num, "is", result)
+
+print("Factorial of", num, "is", factorial(num))

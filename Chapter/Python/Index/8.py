@@ -1,5 +1,3 @@
-# Program to display characters at even index numbers
-
 string = input("Enter a string: ")
 
 print("Characters at even index numbers:")

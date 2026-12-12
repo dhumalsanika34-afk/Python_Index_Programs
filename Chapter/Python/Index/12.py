@@ -1,5 +1,3 @@
-# Program to handle multiple exceptions
-
 try:
     a = int(input("Enter first number: "))
     b = int(input("Enter second number: "))

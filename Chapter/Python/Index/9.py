@@ -1,4 +1,3 @@
-# Demonstration of global and nonlocal keywords
 
 x = 10
 

@@ -1,10 +1,8 @@
 import threading
 import time
 
-# Shared variable
 counter = 0
 
-# Creating a lock
 lock = threading.Lock()
 
 def increment():
@@ -14,15 +12,14 @@ def increment():
         with lock:
             counter += 1
 
-# Creating two threads
+
 t1 = threading.Thread(target=increment)
 t2 = threading.Thread(target=increment)
 
-# Starting threads
+
 t1.start()
 t2.start()
 
-# Waiting for threads to finish
 t1.join()
 t2.join()
 

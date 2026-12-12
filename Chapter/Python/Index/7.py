@@ -1,4 +1,3 @@
-# Program to remove vowels from a string
 
 string = input("Enter a string: ")
 
