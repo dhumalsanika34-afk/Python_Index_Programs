@@ -1,11 +1,14 @@
 def average():
     n = int(input("How many numbers do you want to enter? "))
-    total = 0
+
+    sum = 0
 
     for i in range(n):
         num = float(input("Enter a number: "))
-        total += num
+        sum = sum + num
 
-    return total / n
+    avg = sum / n
+    return avg
 
-print("Average =", average())
+result = average()
+print("Average is:", result)

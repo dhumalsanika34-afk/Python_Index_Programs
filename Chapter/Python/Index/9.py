@@ -1,9 +1,6 @@
-
 x = 10
-
 def outer():
     y = 20
-
     def inner():
         global x
         nonlocal y
@@ -19,8 +16,6 @@ def outer():
 
     print("Inside outer function:")
     print("y =", y)
-
 outer()
-
 print("Outside function:")
 print("Global variable x =", x)

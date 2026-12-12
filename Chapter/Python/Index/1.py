@@ -6,6 +6,7 @@ def factorial(n):
 
 num = int(input("Enter a number: "))
 
-
-
-print("Factorial of", num, "is", factorial(num))
+if num < 0:
+    print("Factorial is not possible for negative numbers")
+else:
+    print("Factorial of", num, "is", factorial(num))
